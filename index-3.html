@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lorenzo Grapich Design</title>
+<meta name="claude:search" content="Sito di Lorenzo Grapich Design: siti web per attività in tutta Italia, con esempi grafici, prezzo di partenza e contatto email.">
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0C0C0C;--paper:#FAFAF9;--mist:#D7E2EA;--steel:#646973;--mag:#B600A8;--vio:#7621B0;--rust:#BE4C00;--ease:cubic-bezier(.16,1,.3,1)}
+html,body{background:var(--ink);font-family:'Kanit',sans-serif;overflow-x:hidden}
+html{scroll-behavior:smooth}
+a{text-decoration:none;color:inherit}
+::selection{background:var(--mag);color:#fff}
+:focus-visible{outline:3px solid #ff5ce8;outline-offset:4px;border-radius:12px}
+.grad{background:linear-gradient(180deg,#646973 0%,#BBCCD7 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.big{font-weight:900;text-transform:uppercase;line-height:.85;letter-spacing:-.03em;text-align:center;width:100%;font-size:clamp(3rem,12vw,160px)}
+.fade-in{opacity:0;transform:translateY(var(--fade-y,30px)) translateX(var(--fade-x,0px));transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.fade-in.visible{opacity:1;transform:none}
+.contact-btn{display:inline-flex;align-items:center;justify-content:center;border-radius:9999px;padding:14px 36px;color:#fff;font-weight:500;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem;white-space:nowrap;background:linear-gradient(123deg,#18011F 7%,#B600A8 37%,#7621B0 72%,#BE4C00 100%);box-shadow:0 4px 4px rgba(181,1,167,.25),4px 4px 12px #7721B1 inset;outline:2px solid #E3E3E3;outline-offset:-3px;transition:transform .5s var(--ease),opacity .2s;will-change:transform}
+.contact-btn:hover{opacity:.92}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.fade-in{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<main style="overflow-x:clip">
+
+<!-- HERO -->
+<style>
+.hero{height:100svh;min-height:600px;display:flex;flex-direction:column;position:relative;overflow:clip;background:radial-gradient(ellipse 60% 45% at 50% 100%,rgba(118,33,176,.35),transparent 70%),var(--ink)}
+.hero-inner{display:flex;flex-direction:column;flex:1;padding:0 10px;position:relative}
+.navbar{width:100%;display:flex;justify-content:space-between;align-items:center;padding:24px 14px 0;gap:10px;position:relative;z-index:30}
+.navbar a{color:var(--mist);font-size:.8rem;font-weight:500;text-transform:uppercase;letter-spacing:.05em;transition:opacity .2s}
+.navbar a:hover{opacity:.6}
+.hero-title-wrap{margin-top:24px;overflow:hidden;text-align:center}
+.hero-title .ht{display:inline-block;white-space:nowrap;font-weight:900}
+.hero-title{font-weight:900;text-transform:uppercase;line-height:.85;letter-spacing:-.03em;white-space:nowrap;font-size:14vw;text-align:center}
+.hero-title span{display:inline-block;transform:translateY(105%);transition:transform 1.1s var(--ease)}
+.loaded .hero-title span{transform:none}
+.hero-bottom{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 14px 28px;gap:16px;position:relative;z-index:20}
+.hero-tagline{color:var(--mist);font-weight:300;text-transform:uppercase;letter-spacing:.05em;line-height:1.4;max-width:260px;font-size:clamp(.75rem,1.4vw,1.4rem)}
+.avatar{position:absolute;left:50%;bottom:150px;transform:translateX(-50%);z-index:10;height:min(54svh,540px);-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+.avatar-inner{height:100%;transition:transform .6s cubic-bezier(.25,1,.5,1);will-change:transform}
+.avatar img{height:100%;width:auto;display:block;filter:drop-shadow(0 0 40px rgba(182,0,168,.25))}
+.hint{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);z-index:21;color:var(--steel);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+@media(min-width:640px){.navbar{padding:24px 24px 0}.navbar a{font-size:1rem}.hero-title{font-size:15vw}.hero-bottom{padding:0 24px 32px;flex-direction:row;justify-content:space-between;align-items:flex-end;text-align:left}.hero-tagline{max-width:240px}.avatar{bottom:0;height:min(76svh,760px);-webkit-mask-image:none;mask-image:none}.contact-btn{padding:16px 44px;font-size:.95rem}}
+@media(min-width:768px){.navbar{padding:32px 40px 0}.navbar a{font-size:1.3rem}.hero-inner{padding:0 40px}.hero-title-wrap{margin-top:12px}.hero-title{font-size:16vw}.hero-bottom{padding:0 40px 40px}.hero-tagline{max-width:280px}}
+@media(min-width:1024px){.avatar{height:min(80svh,820px)}}
+</style>
+<section class="hero">
+ <div class="hero-inner">
+  <nav class="navbar fade-in" style="--fade-y:-20px" data-delay="0" aria-label="Menu">
+   <a href="#servizi">Metodo</a><a href="#progetti">Demo</a><a href="#prezzi">Prezzi</a><a href="#contatti">Contatti</a>
+  </nav>
+  <div class="hero-title-wrap fade-in" style="--fade-y:40px" data-delay="150">
+   <h1 class="hero-title" aria-label="Sono Lorenzo"><b class="ht grad">Sono Lorenzo</b></h1>
+  </div>
+  <div style="flex:1"></div>
+  <div class="hero-bottom">
+   <div class="fade-in" style="--fade-y:20px" data-delay="500"><p class="hero-tagline">Siti web per attività in tutta Italia</p></div>
+   <div class="fade-in" style="--fade-y:20px" data-delay="650"><a href="https://wa.me/393920249227?text=Ciao%20Lorenzo%2C%20vorrei%20una%20bozza%20per%20la%20mia%20attivit%C3%A0" target="_blank" rel="noopener" class="contact-btn magnetic">WhatsApp</a></div>
+  </div>
+ </div>
+ <div class="avatar" id="magnetWrap">
+  <div class="avatar-inner fade-in" id="magnetInner" style="--fade-y:30px" data-delay="600">
+   <img src="hero.jpg" alt="Lorenzo Grapich a bordo piscina, di sera" width="1564" height="2576" draggable="false">
+  </div>
+ </div>
+</section>
+
+<!-- MARQUEE -->
+<style>
+.marquee-section{width:100%;overflow:hidden;padding:96px 0 40px}
+.marquee-rows{display:flex;flex-direction:column;gap:12px}
+.marquee-row{display:flex;gap:12px;will-change:transform}
+.tile{flex-shrink:0;width:320px;height:210px;border-radius:18px;padding:22px;color:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+.tile svg{position:absolute;right:-6%;top:50%;transform:translateY(-50%);height:96%;width:auto}
+.tile small{font-weight:300;font-size:.8rem;opacity:.85;text-transform:uppercase;letter-spacing:.06em;position:relative}
+.tile b{font-weight:900;font-size:2rem;line-height:.9;text-transform:uppercase;position:relative;max-width:60%}
+@media(min-width:768px){.marquee-section{padding-top:160px}.tile{width:420px;height:270px;padding:30px}.tile b{font-size:2.8rem}}
+</style>
+<section class="marquee-section" id="marqueeSection" aria-label="Cosa realizzo">
+ <div class="marquee-rows">
+  <div style="overflow:hidden;width:100%"><div class="marquee-row" id="marqueeRow1" style="transform:translateX(-200px)"></div></div>
+  <div style="overflow:hidden;width:100%"><div class="marquee-row" id="marqueeRow2" style="transform:translateX(200px)"></div></div>
+ </div>
+</section>
+
+<!-- CHI SONO -->
+<style>
+.about-section{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:80px 20px;position:relative}
+.deco{position:absolute;z-index:0;width:90px}
+.deco svg{width:100%;height:auto;display:block;animation:bob 6s var(--ease) infinite alternate}
+.deco.a{top:6%;left:3%}.deco.b{bottom:9%;left:5%}.deco.c{top:7%;right:3%}.deco.d{bottom:8%;right:5%}
+@keyframes bob{to{transform:translateY(-14px) rotate(6deg)}}
+.about-content{display:flex;flex-direction:column;align-items:center;gap:64px;max-width:896px;width:100%;position:relative;z-index:10}
+.about-inner{display:flex;flex-direction:column;align-items:center;gap:40px;width:100%}
+.about-text{color:var(--mist);font-weight:500;text-align:center;line-height:1.7;max-width:580px;font-size:clamp(1rem,2vw,1.35rem)}
+.about-text .char{position:relative;display:inline-block}
+.about-text .ph{visibility:hidden}
+.about-text .cv{position:absolute;inset:0;opacity:.2;transition:opacity .1s}
+@media(min-width:768px){.deco{width:170px}.deco.b{width:140px;left:10%}.deco.d{width:180px;right:9%}.about-content{gap:96px}.about-inner{gap:64px}}
+</style>
+<section class="about-section" id="chi-sono">
+ <div class="deco a fade-in" style="--fade-x:-80px;--fade-y:0px" data-delay="100" id="decoA"></div>
+ <div class="deco b fade-in" style="--fade-x:-80px;--fade-y:0px" data-delay="250" id="decoB"></div>
+ <div class="deco c fade-in" style="--fade-x:80px;--fade-y:0px" data-delay="150" id="decoC"></div>
+ <div class="deco d fade-in" style="--fade-x:80px;--fade-y:0px" data-delay="300" id="decoD"></div>
+ <div class="about-content">
+  <div class="about-inner">
+   <div class="fade-in" style="--fade-y:40px" data-delay="0"><h2 class="big grad">Chi sono</h2></div>
+   <p class="about-text" id="animatedText"></p>
+  </div>
+  <div class="fade-in" style="--fade-y:20px" data-delay="300"><a href="#contatti" class="contact-btn magnetic">Contattami</a></div>
+ </div>
+</section>
+
+<!-- SERVIZI -->
+<style>
+.services-section{display:flex;flex-direction:column;padding:80px 20px 120px;border-radius:40px 40px 0 0;background:var(--paper)}
+.services-section .big{color:var(--ink);margin-bottom:64px}
+.services-list{display:flex;flex-direction:column;align-items:center}
+.svc-wrap{width:100%;max-width:1024px}
+.svc-wrap+.svc-wrap{border-top:1px solid rgba(12,12,12,.15)}
+.svc{display:flex;align-items:flex-start;gap:24px;padding:32px 0;transition:transform .6s var(--ease)}
+.svc:hover{transform:translateX(12px)}
+.svc-num{font-weight:900;line-height:.85;flex-shrink:0;font-size:clamp(3rem,10vw,140px);color:var(--ink)}
+.svc-info{display:flex;flex-direction:column;gap:8px;padding-top:4px}
+.svc-name{font-weight:500;text-transform:uppercase;font-size:clamp(1.1rem,2.2vw,2.1rem);color:var(--ink)}
+.svc-desc{font-weight:300;line-height:1.7;max-width:672px;font-size:clamp(.95rem,1.6vw,1.25rem);color:var(--ink);opacity:.65}
+@media(min-width:768px){.services-section{padding:128px 40px 160px;border-radius:60px 60px 0 0}.services-section .big{margin-bottom:112px}.svc{gap:40px;padding:48px 0}.svc-info{gap:20px}}
+</style>
+<section class="services-section" id="servizi">
+ <div class="fade-in" style="--fade-y:40px" data-delay="0"><h2 class="big">Come lavoro</h2></div>
+ <div class="services-list" id="servicesList"></div>
+</section>
+
+<!-- PROGETTI -->
+<style>
+.projects-section{position:relative;padding:0 16px 80px;border-radius:40px 40px 0 0;margin-top:-40px;z-index:10;background:var(--ink)}
+.projects-head{display:flex;flex-direction:column;align-items:center;padding:80px 0 60px;gap:18px}
+.projects-head p{color:var(--steel);font-size:.9rem;text-align:center}
+.pc-container{height:88vh;min-height:640px;display:flex;align-items:flex-start;justify-content:center;position:sticky;top:72px}
+.pc{position:absolute;width:100%;max-width:1400px;border-radius:36px;border:2px solid var(--mist);padding:16px;display:flex;flex-direction:column;gap:18px;background:var(--ink);transform-origin:top center;will-change:transform}
+.pc-head{display:flex;flex-direction:column;gap:14px}
+.pc-meta{display:flex;align-items:center;gap:20px}
+.pc-num{color:var(--mist);font-weight:900;line-height:.85;font-size:clamp(3rem,9vw,130px)}
+.pc-info{display:flex;flex-direction:column;gap:6px}
+.pc-cat{color:var(--mist);font-weight:500;text-transform:uppercase;font-size:clamp(1rem,2.2vw,2rem)}
+.pc-name{color:var(--mist);font-weight:300;letter-spacing:.05em;font-size:clamp(.95rem,2vw,1.8rem)}
+.pc-btn{display:inline-flex;align-items:center;justify-content:center;border-radius:9999px;border:2px solid var(--mist);padding:12px 32px;color:var(--mist);font-weight:500;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem;white-space:nowrap;align-self:flex-start;transition:background-color .3s}
+.pc-btn:hover{background:rgba(215,226,234,.1)}
+.pc-imgs{display:flex;flex-direction:column;gap:14px}
+.pc-col1{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.panel{border-radius:26px;position:relative;overflow:hidden;color:#fff;padding:18px;display:flex;flex-direction:column;justify-content:flex-end}
+.panel.sm{height:clamp(160px,18vw,250px)}
+.panel.lg{height:clamp(230px,32vw,540px);padding:0}
+.panel em{font-style:normal;font-weight:300;font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;opacity:.85;position:relative}
+.panel strong{font-weight:900;text-transform:uppercase;line-height:.9;font-size:clamp(1.2rem,2.4vw,2.4rem);position:relative}
+.panel .ill{position:absolute;right:-8%;top:50%;transform:translateY(-55%);height:92%;width:auto;transition:transform .9s var(--ease)}
+.panel:hover .ill{transform:translateY(-58%) rotate(-4deg) scale(1.04)}
+.story{position:absolute;right:10%;top:10%;bottom:10%;aspect-ratio:9/16;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.story .bars{position:absolute;top:8px;left:8px;right:8px;display:flex;gap:3px;z-index:2}
+.story .bars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.45)}
+.story .bars i:first-child{background:#fff}
+.story svg{position:absolute;inset:18% 0 auto;width:100%}
+.story b{position:absolute;left:8px;right:8px;bottom:10px;font-size:.62rem;font-weight:700;text-transform:uppercase;line-height:1.1}
+.site{position:absolute;inset:0;display:flex;flex-direction:column}
+.site .bar{height:34px;flex:none;background:rgba(0,0,0,.28);display:flex;gap:7px;align-items:center;padding:0 16px}
+.site .bar i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.55)}
+.site .bar span{margin-left:12px;height:16px;flex:0 1 220px;border-radius:8px;background:rgba(255,255,255,.18)}
+.site .body{flex:1;position:relative;padding:clamp(18px,3vw,44px);display:flex;flex-direction:column;justify-content:center;gap:12px}
+.site nav{position:absolute;top:16px;left:clamp(18px,3vw,44px);right:clamp(18px,3vw,44px);display:flex;justify-content:space-between;align-items:center;font-size:.75rem;font-weight:600;text-transform:uppercase}
+.site nav div{display:flex;gap:14px;opacity:.85}
+.site h3{font-weight:900;text-transform:uppercase;line-height:.88;font-size:clamp(1.8rem,5vw,5.4rem);max-width:58%;position:relative;z-index:1}
+.site p{font-weight:300;max-width:42%;font-size:clamp(.8rem,1.2vw,1.1rem);position:relative;z-index:1}
+.site .cta{align-self:flex-start;padding:10px 22px;border-radius:99px;font-weight:600;font-size:.8rem;text-transform:uppercase;position:relative;z-index:1}
+.site .ill{right:-2%;height:96%;transform:translateY(-48%)}
+.panel.lg:hover .site .ill{transform:translateY(-50%) rotate(-3deg) scale(1.03)}
+@media(min-width:640px){.projects-section{padding:0 32px 80px;border-radius:50px 50px 0 0;margin-top:-48px}.pc{border-radius:50px;padding:24px;gap:26px}.pc-head{flex-direction:row;align-items:center;justify-content:space-between}.pc-meta{gap:32px}}
+@media(min-width:768px){.projects-section{padding:0 40px 120px;border-radius:60px 60px 0 0;margin-top:-56px}.projects-head{padding:128px 0 80px}.pc{border-radius:60px;padding:32px;gap:32px}.pc-container{top:100px}.pc-imgs{flex-direction:row;gap:20px}.pc-col1{width:40%;grid-template-columns:1fr;gap:20px}.pc-col2{width:60%}.pc-col2 .panel.lg{height:100%;min-height:420px}.panel{border-radius:44px;padding:28px}}
+</style>
+<section class="projects-section" id="progetti">
+ <div class="projects-head">
+  <div class="fade-in" style="--fade-y:40px" data-delay="0"><h2 class="big grad">Demo</h2></div>
+  <p>Esempi di quello che so fare, online. Non sono i siti ufficiali delle attività.</p>
+ </div>
+ <div id="projectCards"></div>
+</section>
+
+<!-- PREZZI -->
+<style>
+.pricing{background:var(--paper);color:var(--ink);border-radius:40px 40px 0 0;padding:80px 20px 96px;position:relative;z-index:11;margin-top:-40px}
+.pricing .big{margin-bottom:20px}
+.pricing .lead{text-align:center;font-weight:300;font-size:clamp(1rem,1.6vw,1.25rem);opacity:.65;max-width:560px;margin:0 auto 56px;line-height:1.6}
+.web-card{max-width:1180px;margin:0 auto 20px;border-radius:32px;padding:32px;color:#fff;background:linear-gradient(123deg,#18011F 7%,#B600A8 37%,#7621B0 72%,#BE4C00 100%);display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between;position:relative;overflow:hidden}
+.web-card h3{font-weight:500;text-transform:uppercase;font-size:clamp(1.2rem,2.2vw,2rem)}
+.web-card p{font-weight:300;max-width:440px;line-height:1.6;opacity:.9;margin-top:8px}
+.price{font-weight:900;line-height:.9;font-size:clamp(3rem,8vw,6.5rem);letter-spacing:-.02em}
+.price small{font-size:.2em;font-weight:500;letter-spacing:.06em;text-transform:uppercase;display:block;margin-top:8px;opacity:.85}
+.web-card .contact-btn{background:var(--ink);box-shadow:none}
+.plans{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px}
+.plan{border:2px solid var(--ink);border-radius:32px;padding:28px;display:flex;flex-direction:column;gap:20px;transition:transform .6s var(--ease)}
+.plan:hover{transform:translateY(-8px)}
+.plan h4{font-weight:500;text-transform:uppercase;font-size:1.2rem;letter-spacing:.04em}
+.plan .price{font-size:clamp(3.2rem,6vw,4.6rem)}
+.plan ul{list-style:none;display:flex;flex-direction:column;gap:10px;font-weight:300;font-size:1.05rem}
+.plan li{display:flex;gap:10px;align-items:baseline}
+.plan li::before{content:"";width:10px;height:10px;border-radius:50%;flex:none;background:linear-gradient(135deg,var(--mag),var(--rust))}
+.plan li b{font-weight:600}
+.plan .meter{display:flex;gap:4px}
+.plan .meter i{flex:1;height:6px;border-radius:3px;background:rgba(12,12,12,.12)}
+.plan .meter i.on{background:linear-gradient(90deg,var(--mag),var(--rust))}
+.plan.dark{background:var(--ink);color:var(--mist)}
+.plan.dark .meter i{background:rgba(215,226,234,.15)}
+.plan.dark .meter i.on{background:linear-gradient(90deg,var(--mag),var(--rust))}
+.plans-note{text-align:center;margin-top:28px;font-weight:300;opacity:.6;font-size:.95rem}
+@media(min-width:768px){.pricing{padding:128px 40px 140px;border-radius:60px 60px 0 0;margin-top:-56px}.web-card{padding:44px;border-radius:44px}}
+</style>
+<section class="pricing" id="prezzi">
+ <div class="fade-in" style="--fade-y:40px" data-delay="0"><h2 class="big">Prezzi</h2></div>
+ <p class="lead fade-in" data-delay="100">Una pagina chiara, pensata per il telefono. Prima vedi la bozza, poi decidi.</p>
+ <div class="web-card fade-in" data-delay="150">
+  <div><h3>Pagina web</h3><p>Una pagina con servizi o menù, orari, mappa e contatti. Un giro di modifiche incluso. Testi e foto li fornisci tu; dominio e costi annuali sono a parte.</p></div>
+  <div class="price">da 150€<small>pagamento una tantum</small></div>
+  <a href="#contatti" class="contact-btn magnetic">Richiedi un preventivo</a>
+ </div>
+</section>
+
+<!-- CONTATTI -->
+<style>
+.contact{padding:110px 20px 40px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:40px}
+.mail-link{color:var(--mist);font-weight:300;font-size:clamp(1rem,1.6vw,1.25rem);letter-spacing:.02em;border-bottom:1px solid rgba(215,226,234,.35);padding-bottom:2px;transition:border-color .3s}
+.mail-link:hover{border-color:var(--mist)}
+.foot-link{color:var(--mist);border-bottom:1px solid rgba(215,226,234,.3)}
+.foot-link:hover{border-color:var(--mist)}
+dialog.priv{margin:auto;width:min(760px,calc(100% - 24px));max-height:min(86vh,900px);border:2px solid var(--mist);border-radius:32px;background:var(--ink);color:var(--mist);padding:0;overflow:hidden}
+dialog.priv::backdrop{background:rgba(5,5,5,.75);backdrop-filter:blur(6px)}
+.priv-in{max-height:min(86vh,900px);overflow-y:auto;padding:36px clamp(20px,4vw,48px) 40px;text-align:left}
+.priv h2{font-weight:900;text-transform:uppercase;line-height:.9;font-size:clamp(2.2rem,6vw,3.6rem);letter-spacing:-.02em;margin-bottom:8px}
+.priv .upd{color:var(--steel);font-size:.9rem;margin-bottom:28px}
+.priv h3{font-weight:500;text-transform:uppercase;font-size:1.05rem;letter-spacing:.04em;margin:26px 0 8px;color:#fff}
+.priv p,.priv li{font-weight:300;line-height:1.7;font-size:1rem;color:var(--mist)}
+.priv ul{padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.priv a{color:#ff7ae6;border-bottom:1px solid rgba(255,122,230,.4)}
+.priv-x{position:sticky;top:0;float:right;width:44px;height:44px;border-radius:50%;border:2px solid var(--mist);background:var(--ink);color:var(--mist);font:500 1.2rem Kanit,sans-serif;cursor:pointer;margin:-12px -16px 0 12px}
+.priv-x:hover{background:#1a1a1a}
+.contact p{color:var(--mist);font-weight:300;font-size:clamp(1rem,1.8vw,1.4rem);max-width:540px;line-height:1.6}
+.foot{width:100%;max-width:1240px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--steel);font-size:.95rem;margin-top:60px;border-top:1px solid #222;padding-top:24px}
+@media(min-width:768px){.contact{padding:160px 40px 48px}}
+</style>
+<section class="contact" id="contatti">
+ <div class="fade-in" style="--fade-y:40px" data-delay="0"><h2 class="big grad">Parliamone</h2></div>
+ <p class="fade-in" data-delay="150">Hai un'attività da far crescere? Scrivimi e ti preparo una bozza.</p>
+ <div class="fade-in" data-delay="300" style="display:flex;flex-direction:column;align-items:center;gap:18px"><a href="https://wa.me/393920249227?text=Ciao%20Lorenzo%2C%20vorrei%20una%20bozza%20per%20la%20mia%20attivit%C3%A0" target="_blank" rel="noopener" class="contact-btn magnetic">Scrivimi su WhatsApp</a><a href="tel:+393920249227" class="mail-link">392 024 9227</a><a href="mailto:djlore.booking@gmail.com" class="mail-link">djlore.booking@gmail.com</a></div>
+ <div class="foot"><span>© 2026 Lorenzo Grapich Design</span><a href="#privacy" class="foot-link" id="openPrivacy">Privacy policy</a><span>Siti web · Italia</span></div>
+</section>
+</main>
+<dialog class="priv" id="privacy" aria-labelledby="privTitle">
+ <div class="priv-in">
+  <button class="priv-x" id="closePrivacy" aria-label="Chiudi">×</button>
+  <h2 id="privTitle" class="grad">Privacy policy</h2>
+  <p class="upd">Informativa ai sensi degli artt. 13 e 14 del Regolamento UE 2016/679 (GDPR) · Ultimo aggiornamento: 19 dicembre 2026</p>
+
+  <h3>Titolare del trattamento</h3>
+  <p>Lorenzo Grapich, attività Lorenzo Grapich Design.<br>Email: <a href="mailto:djlore.booking@gmail.com">djlore.booking@gmail.com</a></p>
+
+  <h3>Quali dati raccogliamo</h3>
+  <ul>
+   <li><b>Dati che ci invii tu:</b> quando ci scrivi via email o WhatsApp, o ci chiami, riceviamo il tuo indirizzo email o numero di telefono, il tuo nome e le informazioni che decidi di includere nel messaggio (ad esempio il nome della tua attività o i dettagli del progetto).</li>
+   <li><b>Dati tecnici di navigazione:</b> come ogni sito, il server che ospita la pagina e i fornitori dei caratteri tipografici possono registrare dati tecnici come indirizzo IP, tipo di browser e orario di accesso.</li>
+  </ul>
+  <p>Questo sito non contiene moduli di raccolta dati, non usa strumenti di analisi statistica, pixel pubblicitari o cookie di profilazione.</p>
+
+  <h3>Perché li usiamo e su quale base</h3>
+  <ul>
+   <li>Rispondere alle tue richieste e prepararti un preventivo: misure precontrattuali richieste da te (art. 6.1.b GDPR).</li>
+   <li>Gestire il rapporto di lavoro e gli adempimenti fiscali se diventi cliente: esecuzione del contratto e obblighi di legge (art. 6.1.b e 6.1.c GDPR).</li>
+   <li>Garantire il funzionamento e la sicurezza del sito: legittimo interesse (art. 6.1.f GDPR).</li>
+  </ul>
+
+  <h3>Per quanto tempo li conserviamo</h3>
+  <p>Le email relative a richieste che non diventano un incarico vengono conservate per un massimo di 24 mesi. I dati dei clienti sono conservati per la durata del rapporto e, per i documenti fiscali, per 10 anni come previsto dalla legge.</p>
+
+  <h3>Con chi li condividiamo</h3>
+  <p>I dati non vengono venduti né ceduti a terzi per fini commerciali. Possono essere trattati da fornitori di servizi tecnici che agiscono per nostro conto, in particolare:</p>
+  <ul>
+   <li>Google (servizio email Gmail e caratteri tipografici Google Fonts);</li>
+   <li>WhatsApp (Meta), se ci scrivi lì;</li>
+   <li>il fornitore che ospita il sito;</li>
+   <li>il commercialista, solo per i clienti e per gli obblighi fiscali.</li>
+  </ul>
+  <p>Alcuni di questi fornitori possono trattare dati fuori dall'Unione Europea, sulla base delle garanzie previste dal GDPR, come le decisioni di adeguatezza o le clausole contrattuali standard della Commissione Europea.</p>
+
+  <h3>Cookie</h3>
+  <p>Questo sito non installa cookie di profilazione né cookie di terze parti a fini pubblicitari. Per mostrare i caratteri tipografici il browser si collega ai server di Google Fonts, che possono ricevere il tuo indirizzo IP.</p>
+
+  <h3>I tuoi diritti</h3>
+  <p>In qualsiasi momento puoi chiedere di accedere ai tuoi dati, correggerli, cancellarli, limitarne il trattamento, opporti al trattamento o riceverli in un formato portabile (artt. 15–22 GDPR). Basta scrivere a <a href="mailto:djlore.booking@gmail.com">djlore.booking@gmail.com</a>: risponderemo entro 30 giorni.</p>
+  <p>Se ritieni che il trattamento non sia conforme, puoi presentare reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">garanteprivacy.it</a>).</p>
+
+  <h3>Modifiche</h3>
+  <p>Questa informativa può essere aggiornata. La data dell'ultima modifica è indicata in alto.</p>
+ </div>
+</dialog>
+
+
+<script>
+{
+/* ---------- ILLUSTRAZIONI SVG ---------- */
+const ILL={
+kebab:`<svg class="ill" viewBox="0 0 200 220" aria-hidden="true"><ellipse cx="100" cy="206" rx="46" ry="7" fill="rgba(0,0,0,.25)"/><path d="M50 50 L150 50 L112 190 Q100 204 88 190 Z" fill="#f1cf98"/><path d="M50 50 L150 50 L140 86 L60 86Z" fill="#e8b772"/><path d="M58 118 L142 118 L118 190 Q100 206 82 190Z" fill="#fff"/><path d="M62 132 L138 132 L134 144 L66 144Z" fill="#e23b2e"/><path d="M70 160 L130 160 L127 168 L73 168Z" fill="#e23b2e"/><ellipse cx="100" cy="50" rx="50" ry="14" fill="#f7deb0"/><ellipse cx="100" cy="47" rx="42" ry="10" fill="#8a4321"/><g fill="#5cc04a"><circle cx="68" cy="42" r="9"/><circle cx="84" cy="36" r="10"/><circle cx="104" cy="34" r="9"/><circle cx="124" cy="38" r="10"/><circle cx="136" cy="45" r="7"/></g><g fill="#e5483a"><circle cx="92" cy="44" r="7"/><circle cx="116" cy="46" r="6"/></g><g fill="#fff6e0"><rect x="74" y="44" width="16" height="4" rx="2" transform="rotate(-20 82 46)"/><rect x="118" y="36" width="14" height="4" rx="2" transform="rotate(25 125 38)"/></g><path d="M70 70 Q100 78 130 70" stroke="#d29a55" stroke-width="3" fill="none"/></svg>`,
+bowling:`<svg class="ill" viewBox="0 0 220 220" aria-hidden="true"><ellipse cx="110" cy="206" rx="80" ry="8" fill="rgba(0,0,0,.25)"/><g transform="translate(120 20)"><path d="M30 0 q-14 0 -14 18 q0 12 7 20 q-14 18 -14 54 q0 34 21 46 q21 -12 21 -46 q0 -36 -14 -54 q7 -8 7 -20 q0 -18 -14 -18z" fill="#fff"/><rect x="18" y="30" width="24" height="5" rx="2" fill="#e11d48"/><rect x="17" y="40" width="26" height="5" rx="2" fill="#e11d48"/></g><g transform="translate(150 50) rotate(14)"><path d="M26 0 q-12 0 -12 16 q0 10 6 17 q-12 16 -12 47 q0 30 18 40 q18 -10 18 -40 q0 -31 -12 -47 q6 -7 6 -17 q0 -16 -12 -16z" fill="#f3f0ff"/><rect x="15" y="27" width="22" height="4" rx="2" fill="#e11d48"/><rect x="14" y="35" width="24" height="4" rx="2" fill="#e11d48"/></g><circle cx="78" cy="138" r="64" fill="#3b1ab8"/><circle cx="78" cy="138" r="64" fill="url(#bg1)"/><defs><radialGradient id="bg1" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#9b7bff"/><stop offset=".5" stop-color="#4c1fd1" stop-opacity=".4"/><stop offset="1" stop-color="#140651" stop-opacity=".9"/></radialGradient></defs><g fill="#0b0330"><circle cx="66" cy="110" r="8"/><circle cx="88" cy="104" r="8"/><circle cx="82" cy="128" r="9"/></g><ellipse cx="52" cy="102" rx="14" ry="8" fill="#fff" opacity=".35" transform="rotate(-30 52 102)"/></svg>`,
+poke:`<svg class="ill" viewBox="0 0 220 200" aria-hidden="true"><ellipse cx="110" cy="188" rx="74" ry="8" fill="rgba(0,0,0,.25)"/><ellipse cx="110" cy="92" rx="92" ry="26" fill="#f7f3ea"/><g><rect x="44" y="72" width="26" height="20" rx="5" fill="#ff7f50" transform="rotate(-12 57 82)"/><rect x="72" y="66" width="26" height="20" rx="5" fill="#ff8f62" transform="rotate(8 85 76)"/><rect x="58" y="88" width="24" height="18" rx="5" fill="#ff7448" transform="rotate(18 70 97)"/></g><g fill="#8cc63f"><ellipse cx="126" cy="74" rx="20" ry="8" transform="rotate(-20 126 74)"/><ellipse cx="136" cy="88" rx="20" ry="8" transform="rotate(-10 136 88)"/></g><g fill="#c7e29a"><ellipse cx="128" cy="76" rx="12" ry="4" transform="rotate(-20 128 76)"/><ellipse cx="138" cy="90" rx="12" ry="4" transform="rotate(-10 138 90)"/></g><g fill="#5fa83a"><circle cx="160" cy="82" r="6"/><circle cx="170" cy="92" r="6"/><circle cx="156" cy="96" r="6"/><circle cx="100" cy="98" r="5"/><circle cx="110" cy="102" r="5"/></g><g stroke="#8e44ad" stroke-width="5" stroke-linecap="round"><path d="M96 74 l14 -6"/><path d="M100 84 l16 -4"/></g><g fill="#2b2b2b"><circle cx="80" cy="80" r="1.6"/><circle cx="90" cy="92" r="1.6"/><circle cx="130" cy="98" r="1.6"/><circle cx="66" cy="74" r="1.6"/></g><path d="M18 92 A92 70 0 0 0 202 92 Z" fill="#fff"/><path d="M18 92 A92 70 0 0 0 202 92 Z" fill="url(#pk)"/><defs><linearGradient id="pk" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0f9d8a" stop-opacity=".0"/><stop offset="1" stop-color="#0f9d8a" stop-opacity=".25"/></linearGradient></defs><path d="M30 120 Q110 150 190 120" stroke="#0f9d8a" stroke-width="6" fill="none"/><g stroke="#c58b4b" stroke-width="5" stroke-linecap="round"><path d="M150 20 L120 80"/><path d="M168 24 L130 82"/></g></svg>`,
+reel:`<svg viewBox="0 0 200 220" aria-hidden="true"><rect x="52" y="14" width="96" height="192" rx="20" fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="4"/><circle cx="100" cy="110" r="30" fill="#fff"/><path d="M92 96 L116 110 L92 124Z" fill="#B600A8"/><rect x="66" y="176" width="68" height="6" rx="3" fill="rgba(255,255,255,.5)"/><rect x="66" y="176" width="30" height="6" rx="3" fill="#fff"/></svg>`,
+story:`<svg viewBox="0 0 220 220" aria-hidden="true"><defs><linearGradient id="st" x1="0" x2="1"><stop offset="0" stop-color="#ffd36b"/><stop offset=".5" stop-color="#ff3d9a"/><stop offset="1" stop-color="#8a3cff"/></linearGradient></defs><circle cx="110" cy="110" r="78" fill="none" stroke="url(#st)" stroke-width="10"/><circle cx="110" cy="110" r="62" fill="rgba(255,255,255,.15)"/><circle cx="110" cy="96" r="22" fill="#fff"/><path d="M70 150 q40 -40 80 0" fill="#fff"/></svg>`,
+web:`<svg viewBox="0 0 240 200" aria-hidden="true"><rect x="20" y="30" width="200" height="140" rx="14" fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="4"/><rect x="20" y="30" width="200" height="26" rx="12" fill="rgba(255,255,255,.25)"/><g fill="#fff"><circle cx="38" cy="43" r="4"/><circle cx="52" cy="43" r="4"/><circle cx="66" cy="43" r="4"/></g><rect x="38" y="76" width="96" height="16" rx="4" fill="#fff"/><rect x="38" y="100" width="70" height="8" rx="4" fill="rgba(255,255,255,.6)"/><rect x="38" y="124" width="50" height="20" rx="10" fill="#fff"/><circle cx="174" cy="112" r="30" fill="rgba(255,255,255,.35)"/></svg>`,
+promo:`<svg viewBox="0 0 220 200" aria-hidden="true"><path d="M40 84 L120 50 L120 150 L40 116Z" fill="#fff"/><rect x="24" y="82" width="24" height="36" rx="6" fill="rgba(255,255,255,.7)"/><path d="M56 116 L66 160 L84 160 L78 122Z" fill="rgba(255,255,255,.7)"/><g stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M146 70 L170 56"/><path d="M150 100 L180 100"/><path d="M146 130 L170 144"/></g></svg>`,
+graf:`<svg viewBox="0 0 220 200" aria-hidden="true"><circle cx="82" cy="84" r="46" fill="#fff"/><rect x="100" y="78" width="80" height="80" rx="16" fill="rgba(255,255,255,.55)" transform="rotate(12 140 118)"/><path d="M60 170 L100 104 L140 170Z" fill="rgba(255,255,255,.85)"/></svg>`,
+sparkle:`<svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="sp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7ae6"/><stop offset="1" stop-color="#7621B0"/></linearGradient></defs><path d="M50 2 C54 34 66 46 98 50 C66 54 54 66 50 98 C46 66 34 54 2 50 C34 46 46 34 50 2Z" fill="url(#sp)"/></svg>`,
+};
+
+/* ---------- DATI ---------- */
+const TILES=[
+ ['Siti web','Su misura','linear-gradient(135deg,#B600A8,#7621B0)','web'],
+ ['Bowling Primavera','Demo','linear-gradient(135deg,#2a0f8f,#b600a8)','bowling'],
+ ['California Poke','Demo','linear-gradient(135deg,#0f9d8a,#ff6b5b)','poke'],
+];
+const SERVICES=[
+ ['01','Guardo la tua attività','Cerco come ti trovano oggi online e ti dico cosa non funziona.'],
+ ['02','Ti mostro una bozza','Vedi sul telefono come può diventare, prima di decidere.'],
+ ['03','Pubblico la pagina','Servizi o menù, orari, mappa e contatti, tutto a portata di un tocco.'],
+];
+const PROJECTS=[
+ {n:'01',name:"B'Corner",line:'Burger e birre artigianali',img:'bcorner.jpg',url:'https://b-corner-best-beer-burger-house.github.io/B-Corner---Best-Beer-Burger-House/'},
+ {n:'02',name:'California Poke',line:'Poke bowl',img:'poke.jpg',url:'https://californiapokepescara.github.io'},
+ {n:'03',name:'Bowling Primavera',line:'Bowling e sala giochi',img:'bowling.jpg',url:'https://bowling-primavera.github.io/bowling-primavera/'},
+];
+const ABOUT="Sono Lorenzo, designer. Creo siti web per attività in tutta Italia: chiare, curate e comode dal telefono. Prima ti mostro una bozza, poi decidi.";
+
+/* ---------- RENDER ---------- */
+const $=id=>document.getElementById(id);
+const strip=s=>s.replace(' class="ill"','');
+const tile=t=>`<div class="tile" style="background:${t[2]}">${strip(ILL[t[3]])}<small>${t[1]}</small><b>${t[0]}</b></div>`;
+const r1=$('marqueeRow1'),r2=$('marqueeRow2');
+const rowB=TILES.slice(4).concat(TILES.slice(0,4));
+r1.innerHTML=[...TILES,...TILES,...TILES].map(tile).join('');
+r2.innerHTML=[...rowB,...rowB,...rowB].map(tile).join('');
+
+$('decoA').innerHTML=ILL.sparkle;
+$('decoB').innerHTML=strip(ILL.web);
+$('decoC').innerHTML=strip(ILL.bowling);
+$('decoD').innerHTML=strip(ILL.poke);
+
+const tc=$('animatedText');
+tc.innerHTML=ABOUT.split('').map(ch=>{const c=ch===' '?'&nbsp;':ch;return `<span class="char"><span class="ph">${c}</span><span class="cv">${c}</span></span>`}).join('');
+const cvs=tc.querySelectorAll('.cv');
+
+$('servicesList').innerHTML=SERVICES.map((s,i)=>`<div class="svc-wrap fade-in" style="--fade-y:30px" data-delay="${i*100}"><div class="svc"><span class="svc-num">${s[0]}</span><div class="svc-info"><span class="svc-name">${s[1]}</span><span class="svc-desc">${s[2]}</span></div></div></div>`).join('');
+
+$('projectCards').innerHTML='<div class="work">'+PROJECTS.map(p=>`<article><a href="${p.url}" target="_blank" rel="noopener"><img src="${p.img}" alt="Sito di ${p.name} visto dal telefono" loading="lazy"></a><span>Demo · ${p.line}</span><h3>${p.name}</h3><a class="pc-btn" href="${p.url}" target="_blank" rel="noopener">Apri il sito</a></article>`).join('')+'</div>';
+
+
+
+const dlg=$('privacy');
+const openP=()=>{if(!dlg.open){try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}}};
+const closeP=()=>{dlg.open&&dlg.close();if(location.hash==='#privacy')history.replaceState(null,'',location.pathname+location.search)};
+$('openPrivacy').addEventListener('click',e=>{e.preventDefault();location.hash='privacy';openP()});
+$('closePrivacy').addEventListener('click',closeP);
+dlg.addEventListener('click',e=>{if(e.target===dlg)closeP()});
+dlg.addEventListener('close',()=>{if(location.hash==='#privacy')history.replaceState(null,'',location.pathname+location.search)});
+const route=()=>{if(location.hash==='#privacy')openP()};
+addEventListener('hashchange',route);route();
+/* ---------- ANIMAZIONI ---------- */
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ht=document.querySelector('.hero-title'),hti=ht.querySelector('.ht');
+function fit(){ht.style.fontSize='100px';const w=ht.parentElement.clientWidth;ht.style.fontSize=(100*w/hti.getBoundingClientRect().width*.97)+'px'}
+fit();document.fonts?.ready.then(fit);addEventListener('resize',fit);
+requestAnimationFrame(()=>document.body.classList.add('loaded'));
+const fo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const d=parseInt(e.target.dataset.delay||'0',10);setTimeout(()=>e.target.classList.add('visible'),d);fo.unobserve(e.target)}}),{rootMargin:'50px',threshold:0});
+document.querySelectorAll('.fade-in').forEach(el=>fo.observe(el));
+
+const ms=$('marqueeSection');
+function marquee(){const rect=ms.getBoundingClientRect();const o=(innerHeight-rect.top)*.3;r1.style.transform=`translateX(${o-200}px)`;r2.style.transform=`translateX(${-(o-200)}px)`}
+function text(){const rect=tc.getBoundingClientRect(),vh=innerHeight,s=vh*.8,e=vh*.2;const pr=Math.max(0,Math.min(1,(s-rect.top)/(rect.height+(s-e))));const t=cvs.length;cvs.forEach((c,i)=>{const cp=i/t,a=Math.max(0,cp-.1),b=Math.min(1,cp+.05);c.style.opacity=pr<=a?.2:pr>=b?1:.2+.8*(pr-a)/(b-a)})}
+const ps=$('progetti');
+function stack(){return;const rect=ps.getBoundingClientRect();const pr=Math.max(0,Math.min(1,-rect.top/(ps.scrollHeight-innerHeight)));const T=PROJECTS.length;document.querySelectorAll('.pc').forEach(c=>{const i=+c.dataset.i,st=i/T,tg=1-(T-1-i)*.03;let s=pr<=st?1:1-(1-tg)*((pr-st)/(1-st));s=Math.max(tg,Math.min(1,s));c.style.transform=`scale(${s})`})}
+addEventListener('scroll',()=>{marquee();text();stack()},{passive:true});
+marquee();text();stack();
+
+const mw=$('magnetWrap'),mi=$('magnetInner');
+function magnet(e){const r=mw.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;if(Math.abs(cx-e.clientX)<r.width/2+150&&Math.abs(cy-e.clientY)<r.height/2+150){mi.style.transition='transform .3s cubic-bezier(.25,1,.5,1)';mi.style.transform=`translate3d(${(e.clientX-cx)/3}px,${(e.clientY-cy)/3}px,0)`}else{mi.style.transition='transform .6s cubic-bezier(.87,0,.13,1)';mi.style.transform='translate3d(0,0,0)'}}
+
+if(!reduce&&matchMedia('(hover:hover)').matches){
+ document.querySelectorAll('.magnetic').forEach(b=>{
+  b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});
+  b.addEventListener('pointerleave',()=>{b.style.transform=''});
+ });
+}
+}
+</script>
+
+<style>@media(max-width:767px){.site nav{display:none}.story b{display:none}.story{right:auto;left:50%;transform:translateX(-50%)}.story~em,.story~strong{display:none}.site .ill{opacity:.55}}</style>
+<style>.work{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:28px}.work article{display:flex;flex-direction:column;gap:10px;color:var(--mist);max-width:360px;width:100%;justify-self:center}.work img{width:100%;display:block;border-radius:28px;border:2px solid var(--mist)}.work span{color:var(--steel);font-size:.85rem;margin-top:6px}.work h3{text-transform:uppercase;font-size:1.5rem}</style>
+<style>
+.hero .avatar{position:absolute;inset:0;left:0;bottom:0;width:100%;height:100%;transform:none;z-index:0;pointer-events:none;-webkit-mask-image:none;mask-image:none;background:url(hero.jpg) center/cover}
+.hero .avatar::before{content:"";position:absolute;inset:0;backdrop-filter:blur(28px) brightness(.5);-webkit-backdrop-filter:blur(28px) brightness(.5)}
+.hero .avatar-inner{position:relative;width:100%;height:100%;transform:none!important;opacity:1!important;transition:none}
+.hero .avatar img{width:100%;height:100%;object-fit:cover;object-position:66% 50%;filter:none;user-select:none;-webkit-user-drag:none}
+@media(min-aspect-ratio:4/5){.hero .avatar img{object-fit:contain;object-position:50% 50%}}
+.hero-inner{z-index:2;pointer-events:none}.hero-inner a{pointer-events:auto}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(rgba(12,12,12,.55),transparent 25%,transparent 70%,rgba(12,12,12,.9))}
+.hero .hero-tagline,.hero .navbar a{text-shadow:0 1px 8px rgba(0,0,0,.9)}
+</style>
+</body>
+</html>
